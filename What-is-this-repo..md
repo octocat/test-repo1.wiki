@@ -1,0 +1,1 @@
+This repo is a sample repo consisting of several markdown "posts", about random jargon and other things. It has no known purpose at the time of writing, but assuming this repository is full of Jekyll tests is a good bet.
